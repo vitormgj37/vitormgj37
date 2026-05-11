@@ -1,16 +1,25 @@
-## Hi there 👋
+# Olá, eu sou o Vitor! 👋
 
-<!--
-**vitormgj37/vitormgj37** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudante de Análise e Desenvolvimento de Sistemas pela Unicesumar  
+🐍 Desenvolvedor Python em formação  
+📍 Santos, SP  
 
-Here are some ideas to get you started:
+## 🚀 Sobre mim
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Estou iniciando minha jornada na área de T.I, com foco em Python.
+Atualmente desenvolvendo projetos de automação e análise de dados.
+
+## 🛠️ Tecnologias que estou aprendendo
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/ScikitLearn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+
+## 📂 Projetos
+
+- 🤖 [Automação de Cadastro de Produtos](https://github.com/vitormgj37/automacao-cadastro-produtos)
+- 📊 [Análise de Score de Crédito](https://github.com/vitormgj37/analise-score-credito)
+
+## 📫 Contato
+
+[![LinkedIn](www.linkedin.com/in/vitor-matheus-gomes-jose-64bb80400)
