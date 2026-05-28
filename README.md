@@ -22,4 +22,4 @@ Atualmente desenvolvendo projetos de automação e análise de dados.
 
 ## 📫 Contato
 
-[![LinkedIn](www.linkedin.com/in/vitor-matheus-gomes-jose-64bb80400)
+www.linkedin.com/in/vitormgj
